@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Chat Bot",
+  "description": "An elegant chat bot application that allows users to ask questions and receive real-time, streaming responses from Google's Gemini API.",
+  "requestFramePermissions": []
+}
